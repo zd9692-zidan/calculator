@@ -1,0 +1,31 @@
+.buttonsContainer {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+.button {
+  height: 45px;
+  width: 45px;
+  margin: 10px;
+  padding: 20px;
+  font-size: 15px;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(145deg, #f0f0f0, #340a87);
+  box-shadow: 5px 5px 10px #c0c0c0,
+              -5px -5px 10px #df5959;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+}
+
+.button:hover {
+  background: linear-gradient(145deg, #e0e0e0, #ffffff);
+  transform: translateY(-2px);
+}
+
+.button:active {
+  box-shadow: inset 3px 3px 6px #c0c0c0,
+              inset -3px -3px 6px #ffffff;
+  transform: translateY(2px);
+}

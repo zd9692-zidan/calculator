@@ -1,0 +1,12 @@
+.display {
+  height: 50px;
+  margin: 10px ;
+  width: 175px;
+  font-size: 25px;
+  border-radius: 12px;
+  background: linear-gradient(145deg, #f0f0f0, #3e1296);
+  box-shadow: 5px 5px 10px #c0c0c0,
+              -5px -5px 10px #df5959;
+  cursor: pointer;
+  transition: all 0.2s ease-in-out;
+}
